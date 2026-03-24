@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulaire d'inscription</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <form>
+
+        <fieldset>
+            <legend>Informations personnelles</legend>
+
+            <label>Nom</label>
+            <input type="text" name="nom" required autocomplete="family-name">
+
+            <label>Prénom</label>
+            <input type="text" name="prenom" required autocomplete="given-name">
+
+            <label>Email</label>
+            <input type="email" name="email" required autocomplete="email">
+
+            <label>Téléphone</label>
+            <input type="tel" name="phone" pattern="^0[1-9][0-9]{8}$" placeholder="0612345678" required>
+
+            <label>Date de naissance</label>
+            <input type="date" name="birth" required max="2008-01-01">
+
+        </fieldset>
+
+        <fieldset>
+            <legend>Sécurité</legend>
+
+            <label>Mot de passe</label>
+            <input type="password" name="password" pattern="(?=.*[A-Z])(?=.*[0-9]).{8,}"
+                title="8 caractères minimum, 1 majuscule, 1 chiffre" required>
+
+            <label>Confirmer mot de passe</label>
+            <input type="password" name="confirm" required>
+
+        </fieldset>
+
+        <fieldset>
+            <legend>Informations complémentaires</legend>
+
+            <label>Pays</label>
+            <input list="pays" name="pays" required>
+            <datalist id="pays">
+                <option value="Maroc">
+                <option value="France">
+                <option value="Espagne">
+            </datalist>
+
+            <label>Genre</label>
+            <input type="radio" name="genre" value="Homme" required> Homme
+            <input type="radio" name="genre" value="Femme"> Femme
+
+            <label>Centres d'intérêt</label>
+            <input type="checkbox" name="interet" value="Sport"> Sport
+            <input type="checkbox" name="interet" value="Tech"> Tech
+            <input type="checkbox" name="interet" value="Musique"> Musique
+
+            <label>Biographie</label>
+            <textarea maxlength="200"></textarea>
+
+            <label>Photo de profil</label>
+            <input type="file" accept="image/*">
+
+        </fieldset>
+
+        <label>
+            <input type="checkbox" required> J'accepte les CGU
+        </label>
+
+        <button type="submit">S'inscrire</button>
+
+    </form>
+
+</body>
+
+</html>
