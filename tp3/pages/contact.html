@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contactez-nous - NovaTech Solutions</title>
+
+    <meta name="description" content="Prenez contact avec NovaTech Solutions pour vos projets digitaux à Paris.">
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+
+<body>
+
+    <header class="navbar">
+        <div class="container nav-inner">
+            <a href="../index.html" class="logo">NovaTech Solutions</a>
+            <nav aria-label="Menu principal">
+                <ul class="nav-links">
+                    <li><a href="../index.html">Accueil</a></li>
+                    <li><a href="about.html">A propos</a></li>
+                    <li><a href="services.html">Services</a></li>
+                    <li><a href="gallery.html">Galerie</a></li>
+                    <li><a href="contact.html" class="active">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container">
+        <section>
+            <h1 class="section-title">Parlons de votre projet</h1>
+
+            <div class="contact-grid">
+                <!-- Form Section -->
+                <div>
+                    <h3>Envoyez-nous un message</h3>
+                    <p style="margin-bottom:20px; color:var(--text-light);">Nous vous répondrons sous 24h ouvrées.</p>
+
+                    <form action="#" method="POST" class="card"
+                        style="background:#fff; border:1px solid var(--border-color);">
+                        <div class="form-group">
+                            <label for="nom">Nom Complet *</label>
+                            <input type="text" id="nom" name="nom" placeholder="Jean Dupont" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="email">Email Professionnel *</label>
+                            <input type="email" id="email" name="email" placeholder="jean@entreprise.com" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="telephone">Téléphone</label>
+                            <input type="tel" id="telephone" name="telephone" placeholder="01 23 45 67 89">
+                        </div>
+
+                        <div class="form-group">
+                            <label for="service">Service souhaité</label>
+                            <select id="service" name="service">
+                                <option value="web">Développement Web</option>
+                                <option value="design">Design UX/UI</option>
+                                <option value="cloud">Cloud / DevOps</option>
+                                <option value="ia">Intelligence Artificielle</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="date-souhaitee">Date de démarrage prévue</label>
+                            <input type="date" id="date-souhaitee" name="date-souhaitee">
+                        </div>
+
+                        <div class="form-group">
+                            <label for="budget">Budget estimé (K€) : <output id="budget-value">50</output></label>
+                            <input type="range" id="budget" name="budget" min="5" max="250" value="50"
+                                oninput="document.getElementById('budget-value').value = this.value">
+                        </div>
+
+                        <div class="form-group">
+                            <label>Type de projet :</label>
+                            <input type="radio" id="nouveau" name="type" value="nouveau" checked> <label for="nouveau"
+                                style="display:inline; font-weight:normal;">Nouveau</label>
+                            <input type="radio" id="refonte" name="type" value="refonte"> <label for="refonte"
+                                style="display:inline; font-weight:normal;">Refonte</label>
+                        </div>
+
+                        <div class="form-group">
+                            <input type="checkbox" id="newsletter" name="newsletter">
+                            <label for="newsletter" style="display:inline; font-weight:normal;">S'abonner à la
+                                newsletter technologique</label>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="message">Votre Message</label>
+                            <textarea id="message" name="message" rows="5"
+                                placeholder="Décrivez votre besoin..."></textarea>
+                        </div>
+
+                        <button type="submit" class="btn">Envoyer la demande</button>
+                    </form>
+                </div>
+
+                <!-- Info & Map Section -->
+                <div>
+                    <h3>Nos Coordonnées</h3>
+                    <address style="font-style:normal; margin: 20px 0;">
+                        <p><strong>Siège Social :</strong></p>
+                        <p>12 Rue de l'Innovation, 75008 Paris</p>
+                        <p>Tél : <a href="tel:+33140000000">01 40 00 00 00</a></p>
+                        <p>Email : <a href="mailto:contact@novatech.fr">contact@novatech.fr</a></p>
+                    </address>
+
+                    <h3>Plan d'accès</h3>
+                    <div class="table-wrap" style="height:350px;">
+                        <iframe
+                            src="https://www.openstreetmap.org/export/embed.html?bbox=2.2900,48.8700,2.3300,48.8900&layer=mapnik"
+                            width="100%" height="100%" style="border:0; border-radius:8px;" allowfullscreen=""
+                            loading="lazy">
+                        </iframe>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer style="margin-top:0;">
+        <div class="container">
+            <div class="footer-bottom">
+                <p>&copy; 2025 NovaTech Solutions. Tous droits réservés.</p>
+            </div>
+        </div>
+    </footer>
+
+</body>
+
+</html>

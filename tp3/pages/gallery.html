@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Notre Galerie de Projets | NovaTech Solutions</title>
+
+    <meta name="description" content="Découvrez nos meilleures réalisations digitales : web, mobile et branding.">
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+
+<body>
+
+    <header class="navbar">
+        <div class="container nav-inner">
+            <a href="../index.html" class="logo">NovaTech Solutions</a>
+            <nav aria-label="Menu principal">
+                <ul class="nav-links">
+                    <li><a href="../index.html">Accueil</a></li>
+                    <li><a href="about.html">A propos</a></li>
+                    <li><a href="services.html">Services</a></li>
+                    <li><a href="gallery.html" class="active">Galerie</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container">
+        <section>
+            <h1 class="section-title">Notre Portfolio</h1>
+            <p style="text-align:center; margin-bottom:4rem; color:var(--text-light);">
+                Découvrez une sélection de nos projets les plus marquants. Tous nos visuels s'adaptent à vos écrans.
+            </p>
+
+            <div class="gallery-grid">
+                <!-- Project 1: Responsive Picture -->
+                <article class="gallery-item">
+                    <figure>
+                        <picture>
+                            <source media="(min-width: 1000px)" srcset="../images/pro1.jpg">
+                            <source media="(min-width: 500px)" srcset="../images/pro1.jpg">
+                            <img src="../images/pro1.jpg"
+                                srcset="../images/pro1.jpg 300w, ../images/pro1.jpg 600w, ../images/pro1.jpg 900w"
+                                sizes="(max-width: 600px) 280px, 600px" alt="Site Web LuxBrand">
+                        </picture>
+                        <figcaption>
+                            <strong>LuxBrand E-commerce</strong><br>
+                            Refonte complète de l'expérience d'achat.
+                        </figcaption>
+                    </figure>
+                </article>
+
+                <!-- Project 2 -->
+                <article class="gallery-item">
+                    <figure>
+                        <picture>
+                            <source media="(min-width: 800px)" srcset="../images/pro2.jpg">
+                            <img src="../images/pro2.jpg" alt="Application Mobile FitLife">
+                        </picture>
+                        <figcaption>
+                            <strong>FitLife App</strong><br>
+                            Application de coaching et suivi santé.
+                        </figcaption>
+                    </figure>
+                </article>
+
+                <!-- Project 3 -->
+                <article class="gallery-item">
+                    <figure>
+                        <picture>
+                            <source media="(min-width: 800px)" srcset="../images/pro3.jpg">
+                            <img src="../images/pro3.jpg" alt="Dashbaord IA RetailPro">
+                        </picture>
+                        <figcaption>
+                            <strong>RetailPro Dashboard</strong><br>
+                            Analyse prédictive des stocks par IA.
+                        </figcaption>
+                    </figure>
+                </article>
+
+                <!-- Reusing images for a 6-item grid -->
+                <article class="gallery-item">
+                    <figure>
+                        <picture><img src="../images/pro1.jpg" alt="Project 4"></picture>
+                        <figcaption><strong>Projet Cloud</strong><br>Migration AWS.</figcaption>
+                    </figure>
+                </article>
+                <article class="gallery-item">
+                    <figure>
+                        <picture><img src="../images/pro2.jpg" alt="Project 5"></picture>
+                        <figcaption><strong>TechStart</strong><br>Identité visuelle complète.</figcaption>
+                    </figure>
+                </article>
+                <article class="gallery-item">
+                    <figure>
+                        <picture><img src="../images/pro3.jpg" alt="Project 6"></picture>
+                        <figcaption><strong>SecurePay</strong><br>Plateforme de paiement cryptée.</figcaption>
+                    </figure>
+                </article>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <div class="footer-bottom">
+                <p>&copy; 2025 NovaTech Solutions. Tous droits réservés.</p>
+            </div>
+        </div>
+    </footer>
+
+</body>
+
+</html>
